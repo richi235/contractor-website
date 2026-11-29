@@ -7,14 +7,19 @@ Ich unterstütze Technologieunternehmen bei der Architektur, Entwicklung und Opt
 über Softwarearchitektur bis zur Systemintegration.
 
 * Schwerpunkte & Leistungen
-- *Embedded Software Engineering:* Architektur und Entwicklung in C / C++ / Rust für Mikrocontroller und Embedded Linux
-- *System- & Hardware-Integration:* Board Bring-up, Treiberentwicklung, Echtzeit-Anforderungen (RTOS) und Debugging
+
+- Linux Kernel Entwicklung
+  - Low Level Networking Code (Firewalls, VPN Systeme)
+  - Treiber
+  - BSPs und Systemarchitektur (Yocto, Buldroot, e2factory)
+- Technische Teamleitung und System-Architekturverantwortung
+- Debugging & Performance Engineering
+- Security kritische Software
+- Kryptographie (Systemarchitektur und Optimierung)
 - *Technische Beratung & Reviews:* Architektur-Analysen, Performance-Optimierung und Code-Qualität in laufenden Entwicklungsprojekten
 
-* Arbeitsweise
-Ich arbeite eigenverantwortlich auf Projektbasis – remote oder nach Absprache vor Ort – und unterstütze Entwicklungsteams bei zeitkritischen Meilensteinen sowie spezialisierten technischen Fragestellungen.
-
 Ergänzend biete ich praxisnahe [[file:schulungen.org][IT-Schulungen und Workshops]] für Entwicklerteams an.
+
 
 * Kontakt
 Für Projektanfragen oder ein unverbindliches Erstgespräch erreichen Sie mich per E-Mail:
