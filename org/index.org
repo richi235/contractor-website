@@ -1,8 +1,10 @@
-#+TITLE: [Dein Vor- und Nachname]
+#+TITLE: Richard Sailer
 #+SUBTITLE: Freiberuflicher IT-Berater & Embedded-Systems-Spezialist
 #+LANGUAGE: de
+#+OPTIONS: ^:{}
 
-Ich unterstütze Technologieunternehmen bei der Architektur, Entwicklung und Optimierung komplexer Embedded-Systeme – von der hardwarenahen Programmierung bis zur Systemintegration.
+Ich unterstütze Technologieunternehmen bei der Architektur, Entwicklung und Optimierung komplexer Embedded-Systeme – von der hardwarenahen Programmierung,
+über Softwarearchitektur bis zur Systemintegration.
 
 * Schwerpunkte & Leistungen
 - *Embedded Software Engineering:* Architektur und Entwicklung in C / C++ / Rust für Mikrocontroller und Embedded Linux
@@ -17,4 +19,4 @@ Ergänzend biete ich praxisnahe [[file:schulungen.org][IT-Schulungen und Worksho
 * Kontakt
 Für Projektanfragen oder ein unverbindliches Erstgespräch erreichen Sie mich per E-Mail:
 
-- *E-Mail:* [[mailto:kontakt@nachname-embedded.de][kontakt@nachname-embedded.de]]
+- *E-Mail:* [[mailto:richard_sailer@systemli.org][richard_sailer@systemli.org]]
