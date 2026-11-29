@@ -1,0 +1,26 @@
+#+TITLE: Impressum
+#+LANGUAGE: de
+
+* Angaben gemäß § 5 DDG
+[Dein Vor- und Nachname]\
+Freiberuflicher IT-Berater\
+[Deine Straße und Hausnummer]\
+[PLZ Ort]\
+Deutschland
+
+* Kontakt
+- *E-Mail:* [[mailto:kontakt@nachname-embedded.de][kontakt@nachname-embedded.de]]
+- *Telefon:* [Deine Telefonnummer]
+
+* Umsatzsteuer-ID
+Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:\
+[DE123456789 – hier eintragen, sobald der Brief vom BZSt da ist; bis dahin diese zwei Zeilen weglassen]
+
+* Berufsbezeichnung und berufsrechtliche Regelungen
+Berufsbezeichnung: Freiberuflicher IT-Berater (verliehen in der Bundesrepublik Deutschland).\
+Es bestehen keine besonderen berufsrechtlichen Regelungen.
+
+* Redaktionell verantwortlich gemäß § 18 Abs. 2 MStV
+[Dein Vor- und Nachname]\
+[Deine Straße und Hausnummer]\
+[PLZ Ort]

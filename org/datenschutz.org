@@ -1,0 +1,37 @@
+#+TITLE: Datenschutzerklärung
+#+LANGUAGE: de
+
+* 1. Verantwortlicher
+Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
+
+[Dein Vor- und Nachname]\
+[Deine Straße und Hausnummer]\
+[PLZ Ort]\
+E-Mail: [[mailto:kontakt@nachname-embedded.de][kontakt@nachname-embedded.de]]
+
+* 2. Hosting über GitHub Pages
+Diese Website wird über *GitHub Pages* gehostet, einen Dienst der GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (für Nutzer im Europäischen Wirtschaftsraum: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande).
+
+Beim Aufruf dieser Website erfasst GitHub automatisiert technische Verbindungsdaten in sogenannten Server-Logfiles (insbesondere IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene URL, Browsertyp und Betriebssystem). Dies ist technisch erforderlich, um die Website auszuliefern und die Systemsicherheit zu gewährleisten.
+
+- *Rechtsgrundlage:* Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website).
+- *Drittlandtransfer:* GitHub Inc. ist unter dem EU-US Data Privacy Framework zertifiziert, wodurch ein angemessenes Datenschutzniveau gewährleistet ist.
+
+Diese Website verwendet *keine Cookies*, keine Analyse- oder Tracking-Tools und lädt keine externen Schriftarten oder Skripte von Drittservern nach.
+
+* 3. Kontaktaufnahme per E-Mail
+Wenn Sie per E-Mail Kontakt aufnehmen, werden Ihre Angaben (E-Mail-Adresse, Name sowie der Inhalt Ihrer Nachricht) zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen gespeichert.
+
+- *Rechtsgrundlage:* Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen bzw. Vertragserfüllung) oder Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung geschäftlicher Anfragen).
+- *Speicherdauer:* Ihre Daten werden gelöscht, sobald Ihre Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten (z. B. handels- oder steuerrechtliche Fristen) entgegenstehen.
+
+* 4. Ihre Rechte als betroffene Person
+Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf:
+- *Auskunft* über Ihre gespeicherten personenbezogenen Daten (Art. 15 DSGVO),
+- *Berichtigung* unrichtiger Daten (Art. 16 DSGVO),
+- *Löschung* Ihrer Daten (Art. 17 DSGVO),
+- *Einschränkung* der Verarbeitung (Art. 18 DSGVO),
+- *Datenübertragbarkeit* (Art. 20 DSGVO) sowie
+- *Widerspruch* gegen die Verarbeitung (Art. 21 DSGVO).
+
+Zudem steht Ihnen ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu (Art. 77 DSGVO).
