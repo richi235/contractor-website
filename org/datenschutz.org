@@ -1,12 +1,13 @@
 #+TITLE: Datenschutzerklärung
 #+LANGUAGE: de
+#+OPTIONS: ^:{}
 
 * 1. Verantwortlicher
 Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
 
-[Richard Sailer]\
-[Goldammerstraße 2]\
-[86179 Augsburg]\
+Richard Sailer\\
+Goldammerstraße 2\\
+86179 Augsburg\\
 E-Mail: [[mailto:richard_sailer@systemli.org][richard_sailer@systemli.org]]
 
 * 2. Hosting über GitHub Pages
