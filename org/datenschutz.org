@@ -4,10 +4,10 @@
 * 1. Verantwortlicher
 Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
 
-[Dein Vor- und Nachname]\
-[Deine Straße und Hausnummer]\
-[PLZ Ort]\
-E-Mail: [[mailto:kontakt@nachname-embedded.de][kontakt@nachname-embedded.de]]
+[Richard Sailer]\
+[Goldammerstraße 2]\
+[86179 Augsburg]\
+E-Mail: [[mailto:richard_sailer@systemli.org][richard_sailer@systemli.org]]
 
 * 2. Hosting über GitHub Pages
 Diese Website wird über *GitHub Pages* gehostet, einen Dienst der GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (für Nutzer im Europäischen Wirtschaftsraum: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande).
@@ -18,6 +18,7 @@ Beim Aufruf dieser Website erfasst GitHub automatisiert technische Verbindungsda
 - *Drittlandtransfer:* GitHub Inc. ist unter dem EU-US Data Privacy Framework zertifiziert, wodurch ein angemessenes Datenschutzniveau gewährleistet ist.
 
 Diese Website verwendet *keine Cookies*, keine Analyse- oder Tracking-Tools und lädt keine externen Schriftarten oder Skripte von Drittservern nach.
+Diese Webseite verwendet außerdem nicht ein Byte Javascript. Denn Javascript ist Schmutz. Alle .html inhalte wurden statisch aus Emacs generiert.
 
 * 3. Kontaktaufnahme per E-Mail
 Wenn Sie per E-Mail Kontakt aufnehmen, werden Ihre Angaben (E-Mail-Adresse, Name sowie der Inhalt Ihrer Nachricht) zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen gespeichert.
