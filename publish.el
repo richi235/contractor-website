@@ -31,5 +31,5 @@
 <a href=\"datenschutz.html\">Datenschutz</a>
 </nav></header>"
          :html-postamble "<footer>
-<p>&copy; 2026 [Dein Vor- und Nachname] &middot; <a href=\"impressum.html\">Impressum</a> &middot; <a href=\"datenschutz.html\">Datenschutz</a></p>
+<p>&copy; 2026 Richard Sailer &middot; <a href=\"impressum.html\">Impressum</a> &middot; <a href=\"datenschutz.html\">Datenschutz</a></p>
 </footer>")))
