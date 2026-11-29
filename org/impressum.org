@@ -1,26 +1,27 @@
 #+TITLE: Impressum
 #+LANGUAGE: de
+#+OPTIONS: ^:{}
 
 * Angaben gemäß § 5 DDG
-[Richard Sailer]\
-Freiberuflicher IT-Berater\
-[Goldammerstraße 2]\
-[86179 Augsburg]\
+Richard Sailer\\
+Freiberuflicher IT-Berater\\
+Goldammerstraße 2\\
+86179 Augsburg\\
 Deutschland
 
 * Kontakt
 - *E-Mail:* [[mailto:richard_sailer@systemli.org][richard_sailer@systemli.org]]
-- *Telefon:* [0821 7961 4261]
+- *Telefon:* 0821 7961 4261
 
 * Umsatzsteuer-ID
-# Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:\
+# Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:\\
 # [DE123456789 – hier eintragen, sobald der Brief vom BZSt da ist; bis dahin diese zwei Zeilen weglassen]
 
 * Berufsbezeichnung und berufsrechtliche Regelungen
-Berufsbezeichnung: Freiberuflicher IT-Berater (verliehen in der Bundesrepublik Deutschland).\
+Berufsbezeichnung: Freiberuflicher IT-Berater (verliehen in der Bundesrepublik Deutschland).\\
 Es bestehen keine besonderen berufsrechtlichen Regelungen.
 
 * Redaktionell verantwortlich gemäß § 18 Abs. 2 MStV
-[Richard Sailer]\
-[Goldammerstraße 2]\
-[86179 Augsburg]
+Richard Sailer\\
+Goldammerstraße 2\\
+86179 Augsburg
