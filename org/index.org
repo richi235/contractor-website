@@ -18,8 +18,6 @@ Ich unterstütze Technologieunternehmen bei der Architektur, Entwicklung und Opt
 - Kryptographie (Systemarchitektur und Optimierung)
 - *Technische Beratung & Reviews:* Architektur-Analysen, Performance-Optimierung und Code-Qualität in laufenden Entwicklungsprojekten
 
-Ergänzend biete ich praxisnahe [[file:schulungen.org][IT-Schulungen und Workshops]] für Entwicklerteams an.
-
 
 * Kontakt
 Für Projektanfragen oder ein unverbindliches Erstgespräch erreichen Sie mich per E-Mail:

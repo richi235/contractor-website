@@ -26,7 +26,6 @@
          ;; Navigation oben & Rechtliches unten
          :html-preamble "<header><nav>
 <a href=\"index.html\">Beratung</a>
-<a href=\"schulungen.html\">Schulungen</a>
 <a href=\"impressum.html\">Impressum</a>
 <a href=\"datenschutz.html\">Datenschutz</a>
 </nav></header>"
