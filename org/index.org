@@ -12,12 +12,33 @@ Ich unterstütze Technologieunternehmen bei der Architektur, Entwicklung und Opt
   - Low Level Networking Code (Firewalls, VPN Systeme)
   - Treiber
   - BSPs und Systemarchitektur (Yocto, Buldroot, e2factory)
-- Technische Teamleitung und System-Architekturverantwortung
-- Debugging & Performance Engineering
-- Security kritische Software
+- Technische Projekt- und Architekturverantwortung
+- Systematisches Debugging & Performance Engineering
+- Security-kritische Softwareentwicklung
 - Kryptographie (Systemarchitektur und Optimierung)
 - *Technische Beratung & Reviews:* Architektur-Analysen, Performance-Optimierung und Code-Qualität in laufenden Entwicklungsprojekten
 
+* Fähigkeiten
+
+** Programmiersprachen
+   - *Sehr gut:* C (C89, C99, C11), Perl5, Bash
+   - *Gut:* C++, Java, Python (2&3)
+   - *Basic:* Haskell, Rust, ML, Erlang, Lisp, Lua
+
+** Systeme, Konzepte und Tooling
+   - *Sehr gut:* Betriebssystemarchitektur, Linux, Performance Engineering, Systemprogrammierung, Kommunikationsysteme, Softwarearchitektur
+   - *Gut:* Kryptographie,  Security, Xen, Netzwerksimulation, Prozessorarchitektur, ARM, RISC-V, MIPS, Bare-Metal Entwicklung, MQX, RTOS
+   - *Basic:* UI/UX, GUIs, deklaritive und funktionale Programmierung
+
+** Allgemein (Non-IT)
+   - *Sehr gut:* Englisch (Sprache & Schrift), selbstorganisiertes Arbeiten, wissenschaftliches Arbeiten, klare und einfache technische/fachliche Kommunikation/Erklären
+   - *Gut:* Projektmanagment, Teamleitung, theoretische Informatik, Mathematik
+   - *Basic:* Requirement Engineering, Marketing
+
+* Ausgewählte Projekte und Verantwortungen bisher:
+  - High Throughput Multipath Networking Systems: Orbius Communications (technische Projektverantwortung als Staff Scientist)
+  - Debugging einer Dateisystem Implementierung in Baremetal C (Cortex-M4)
+  - Verantwortung für das Basis Linux System (BSP, embedded Linux) eines Medizingerätes (IEC 62304)
 
 * Kontakt
 Für Projektanfragen oder ein unverbindliches Erstgespräch erreichen Sie mich per E-Mail:
