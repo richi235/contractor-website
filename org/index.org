@@ -11,7 +11,7 @@ Ich unterstütze Technologieunternehmen bei der Architektur, Entwicklung und Opt
 - Linux Kernel Entwicklung
   - Low Level Networking Code (Firewalls, VPN Systeme)
   - Treiber
-  - BSPs und Systemarchitektur (Yocto, Buldroot, e2factory)
+  - BSPs und Systemarchitektur (Yocto, Buildroot, e2factory)
 - Technische Projekt- und Architekturverantwortung
 - Systematisches Debugging & Performance Engineering
 - Security-kritische Softwareentwicklung
